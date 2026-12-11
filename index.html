@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SPORTS ZONE — sports equipment, shoes and fitness gear.">
+  <title>SPORTS ZONE | Play Hard. Win Big.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">BIG SEASON SALE — UP TO 70% OFF SELECTED GEAR</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Sports Zone home"><span class="brand-mark">SZ</span><span>SPORTS<span class="brand-blue">ZONE</span></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search gear..." aria-label="Search products"></label>
+      <button class="icon-btn" id="wishlistToggle" aria-label="Show wishlist">♡ <span id="wishlistCount">0</span></button>
+      <button class="cart-btn" id="cartToggle" aria-label="Open shopping cart">Cart <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">BUILT FOR EVERY GAME</p>
+        <h1>GEAR UP FOR<br><span>GREATNESS.</span></h1>
+        <p class="hero-copy">The right equipment. The right mindset. Your next big moment starts here.</p>
+        <a class="primary-btn" href="#shop">SHOP THE COLLECTION <span>→</span></a>
+        <div class="hero-note"><strong>70%</strong><span>UP TO OFF<br>SELECTED ITEMS</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Athlete training with sports equipment">
+        <div class="hero-orbit"></div><div class="hero-label">PLAY<br>HARD.</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>01</strong><span>QUALITY GEAR</span></div><div><strong>02</strong><span>GREAT VALUE</span></div><div><strong>03</strong><span>MADE FOR PLAY</span></div><div><strong>04</strong><span>ALL SPORTS. ONE STORE.</span></div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR GAME</p><h2>SHOP BY <span>SPORT</span></h2></div><p>Everything you need to train, compete and enjoy the game.</p></div>
+      <div class="category-grid">
+        <button class="category-card cat-cricket" data-category="Cricket"><span>01 / BAT & BALL</span><b>CRICKET</b><i>Explore →</i></button>
+        <button class="category-card cat-football" data-category="Football"><span>02 / THE BEAUTIFUL GAME</span><b>FOOTBALL</b><i>Explore →</i></button>
+        <button class="category-card cat-fitness" data-category="Gym"><span>03 / TRAIN STRONG</span><b>FITNESS</b><i>Explore →</i></button>
+        <button class="category-card cat-racket" data-category="Badminton"><span>04 / COURT READY</span><b>BADMINTON</b><i>Explore →</i></button>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE SPORTS ZONE EDIT</p><h2>GEAR THAT <span>GETS YOU</span></h2></div><p>Pick your essentials and get in the game.</p></div>
+      <div class="shop-controls">
+        <div class="filter-pills" id="filterPills">
+          <button class="filter-pill active" data-category="All">All Gear</button>
+          <button class="filter-pill" data-category="Cricket">Cricket</button>
+          <button class="filter-pill" data-category="Football">Football</button>
+          <button class="filter-pill" data-category="Basketball">Basketball</button>
+          <button class="filter-pill" data-category="Badminton">Badminton</button>
+          <button class="filter-pill" data-category="Gym">Gym</button>
+          <button class="filter-pill" data-category="Shoes">Shoes</button>
+        </div>
+        <select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="rating">Top rated</option></select>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No products found. Try another search or category.</p>
+    </section>
+
+    <section class="promo-band">
+      <div><p class="eyebrow">DON'T WAIT FOR GAME DAY</p><h2>YOUR NEXT WIN<br>STARTS <span>NOW.</span></h2><p>Discover gear that helps you bring your best.</p><a class="light-btn" href="#shop">FIND YOUR GEAR →</a></div>
+      <div class="promo-stamp">SPORTS<br><b>ZONE</b><small>PLAY HARD. WIN BIG.</small></div>
+    </section>
+
+    <section class="section about-section" id="about"><p class="eyebrow">OUR PROMISE</p><h2>MADE FOR THE <span>LOVE OF SPORT.</span></h2><p>SPORTS ZONE brings your favourite sports essentials together in one place. From the first practice to the final whistle, find gear for every move, every goal and every personal best.</p></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">SZ</span><span>SPORTS<span class="brand-blue">ZONE</span></span></a><p>Play Hard. Win Big.</p><div class="footer-links"><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a><a href="mailto:hello@sportszone.example">Contact</a></div><small>© <span id="year"></span> SPORTS ZONE. Demo storefront.</small></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>YOUR CART</h2></div><button class="close-btn" id="closeCart" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p class="small-note">Shipping and taxes are calculated at checkout.</p><button class="primary-btn checkout-btn" id="checkoutBtn">CHECK OUT →</button></div>
+  </aside>
+
+  <dialog id="checkoutDialog" class="checkout-dialog">
+    <form method="dialog" id="checkoutForm">
+      <button class="close-btn dialog-close" aria-label="Close checkout">×</button>
+      <p class="eyebrow">ALMOST GAME TIME</p><h2>CHECKOUT</h2>
+      <label>Full name<input required name="name" placeholder="Your name"></label>
+      <label>Email address<input required type="email" name="email" placeholder="you@example.com"></label>
+      <label>Delivery address<textarea required name="address" rows="3" placeholder="Street, city, PIN code"></textarea></label>
+      <label>Payment preference<select name="payment"><option>Cash on Delivery</option><option>UPI (demo only)</option><option>Card (demo only)</option></select></label>
+      <div class="subtotal"><span>Order total</span><strong id="checkoutTotal">₹0</strong></div>
+      <button class="primary-btn" type="submit" id="placeOrderBtn">PLACE DEMO ORDER →</button>
+      <p class="small-note">Demo checkout only. No payment will be collected.</p>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
